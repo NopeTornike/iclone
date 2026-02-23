@@ -1,0 +1,13 @@
+{
+  "name": "iclone-online-shop",
+  "version": "1.0.0",
+  "description": "Minimal online shop frontend template in vanilla HTML, CSS and JavaScript.",
+  "private": true,
+  "scripts": {
+    "start": "live-server ."
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
+
